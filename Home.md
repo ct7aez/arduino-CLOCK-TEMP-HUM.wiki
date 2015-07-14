@@ -4,3 +4,19 @@ Welcome to the arduino-CLOCK-TEMP-HUM wiki!
 
 Use I2C pull-up resistors on one board only.
 
+Translation:
+
+Dom - Sun
+
+Seg - Mon
+
+Ter - Tue
+
+Qua - Wed
+
+Qui - Thu
+
+Sex - Fri
+
+Sab - Sat
+
